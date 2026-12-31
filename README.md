@@ -1,29 +1,17 @@
-![A systems sketch: source passages converge on a citation, and an order queue leads to storage.](./assets/systems.svg)
+[![Kevin Liu · Software Developer](./assets/kevin.svg)](https://kevinliu-dev.vercel.app/)
 
-# Kevin Liu
+[Portfolio](https://kevinliu-dev.vercel.app/) &nbsp; · &nbsp; [Résumé](https://kevinliu-dev.vercel.app/Kevin-Liu-Resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kevin-liu-0516-) &nbsp; · &nbsp; [Contact](https://kevinliu-dev.vercel.app/#contact)
 
-**Applied AI & backend engineering** · Computer Science co-op at the University of Waterloo
+I study Computer Science at the **University of Waterloo** and previously worked at **Agfa HealthCare**. Most of my work is in applied AI and backend engineering. I also build web apps and games.
 
-My recent projects started with two questions: can a reader trace an AI answer back to the right clause, and what happens when hundreds of people try to buy the last voucher?
+### Selected projects
 
-[Explore my portfolio](https://kevinliu-dev.vercel.app/)
+[**PolicyLens**](https://github.com/K-L-16/PolicyLens) — Compare insurance policies and trace each finding to its source page.
 
-## Selected projects
+[**SpotFlow**](https://github.com/K-L-16/SpotFlow-High-Concurrency-Backend) — Reserve vouchers and queue orders during flash sales.
 
-### [PolicyLens](https://github.com/K-L-16/PolicyLens) · Evidence-backed policy comparison
+[**GoChat**](https://github.com/K-L-16/GoChat) — Share messages and photos in real time.
 
-PolicyLens compares insurance documents and points to the page behind each finding. If a comparison lacks evidence from one of the selected policies, it flags the gap instead of ranking them.
+[**I’m Not AI**](https://github.com/K-L-16/ImNotAi) — Chat with other players and vote on who’s an AI.
 
-I compared five retrieval strategies on **120 held-out synthetic queries**. Neural reranking raised hybrid search from **0.936 to 0.987 NDCG@5**; dense retrieval with the same reranker reached the same score. [See how the experiment works.](https://github.com/K-L-16/PolicyLens/blob/main/evaluations/README.md#paired-retrieval-experiment)
-
-`Python` · `FastAPI` · `LangGraph` · `Milvus`
-
-### [SpotFlow](https://github.com/K-L-16/SpotFlow-High-Concurrency-Backend) · Flash-sale ordering
-
-A Redis Lua script checks stock and repeat orders in one atomic operation. RabbitMQ queues accepted requests for a worker to write to MySQL. In my JMeter peak-load test, this path handled **1,300+ requests/sec**, compared with **300** using database locking. [Follow an order through the pipeline.](https://github.com/K-L-16/SpotFlow-High-Concurrency-Backend#ordering-pipeline)
-
-`Java` · `Spring Boot` · `Redis` · `RabbitMQ` · `MySQL`
-
-## Test infrastructure
-
-During my co-op at **Agfa HealthCare**, I tested whether we could split end-to-end tests without losing the failures they caught. I used fault injection to check that the service-level tests detected the faults and identified which service had failed.
+[More projects ↗](https://kevinliu-dev.vercel.app/#projects)
